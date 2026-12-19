@@ -4,7 +4,7 @@
 
 **Cel:** Gotowa gra pamięciowa w przeglądarce w klimacie Halloween: odnajdywanie par kart na czas. Projekt zakończony, bez dalszych zmian.
 
-**Etap:** Opublikowana (2 z 2) · **Zrobione:** 4 z 4 · **Następny krok:** —
+**Stan:** Gotowy · **Etap:** Opublikowana (2 z 2) · **Zrobione:** 4 z 4 · **Następny krok:** —
 
 ## Czeka na Ciebie (0)
 

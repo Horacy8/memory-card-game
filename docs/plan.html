@@ -113,6 +113,7 @@ body.embed header.top .crumb, body.embed .fresh { display: none; }
 .label.ok { color: var(--ok-ink); } .label.info { color: var(--info); } .label.warn { color: var(--warning); } .label.critical { color: var(--critical-ink); }
 h1.display { margin: 14px 0 12px; font-size: 60px; line-height: 62px; font-weight: 800; letter-spacing: -.035em; text-wrap: balance; }
 .lead { margin: 0; max-width: 640px; font-size: 18px; line-height: 27px; color: var(--ink-2); text-wrap: pretty; }
+.why { margin: var(--s3) 0 0; max-width: 640px; font-size: 14px; line-height: 21px; color: var(--muted); }
 .progress-card { background: linear-gradient(180deg, color-mix(in srgb, var(--surface) 96%, var(--ink) 4%), var(--surface)); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--s5); box-shadow: var(--shadow-card); }
 .progress-top { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s3); }
 .big { font-size: 44px; line-height: 44px; font-weight: 800; letter-spacing: -.03em; }
@@ -353,7 +354,7 @@ body.is-compact .overview { display: none; }
 </style>
 </head>
 <body>
-<script>window.PLAN={"plan":{"schemaVersion":1,"kind":"game","project":"memory-card-game","title":"Memory Card Game","goal":"Gotowa gra pamięciowa w przeglądarce w klimacie Halloween: odnajdywanie par kart na czas. Projekt zakończony, bez dalszych zmian.","updated":"2026-12-19T19:20:00+01:00","phases":[{"id":"game","title":"Gra"},{"id":"live","title":"Opublikowana"}],"phase":"live","current":null,"items":[{"id":"1","phase":"game","title":"Plansza i karty","text":"Układ strony, style i obrazki kart.","status":"done","deps":[],"done":"2021-05-24"},{"id":"2","phase":"game","title":"Zasady gry","text":"Tasowanie, dobieranie par, limit 100 sekund, licznik odsłonięć, wygrana i koniec gry.","status":"done","deps":["1"],"done":"2021-06-01"},{"id":"3","phase":"game","title":"Dźwięki","text":"Muzyka i dźwięki odkrycia karty, pary, wygranej i końca gry.","status":"done","deps":["2"],"done":"2021-06-01"},{"id":"4","phase":"live","title":"Publikacja i opis","text":"Gra działa na GitHub Pages, README z linkiem do demo.","status":"done","milestone":true,"deps":["3"],"done":"2022-06-17"}],"backlog":[],"links":{"repo":"https://github.com/Horacy8/memory-card-game"},"ext":{}},"state":{"stage":"live","summary":"Projekt zakończony: gra gotowa i opublikowana, bez dalszych zmian.","next":"","updated":"2026-12-19T19:28:36+01:00","waiting":[]},"decisions":[{"id":"D-01","title":"Projekt zakończony","text":"Gra jest gotowa i zostaje bez dalszych zmian.","full":"Gra jest gotowa i zostaje bez dalszych zmian.","ceo":false,"date":"2026-12-19"}]};</script>
+<script>window.PLAN={"plan":{"schemaVersion":1,"kind":"game","project":"memory-card-game","title":"Memory Card Game","goal":"Gotowa gra pamięciowa w przeglądarce w klimacie Halloween: odnajdywanie par kart na czas. Projekt zakończony, bez dalszych zmian.","updated":"2026-12-19T19:20:00+01:00","phases":[{"id":"game","title":"Gra"},{"id":"live","title":"Opublikowana"}],"phase":"live","current":null,"items":[{"id":"1","phase":"game","title":"Plansza i karty","text":"Układ strony, style i obrazki kart.","status":"done","deps":[],"done":"2021-05-24"},{"id":"2","phase":"game","title":"Zasady gry","text":"Tasowanie, dobieranie par, limit 100 sekund, licznik odsłonięć, wygrana i koniec gry.","status":"done","deps":["1"],"done":"2021-06-01"},{"id":"3","phase":"game","title":"Dźwięki","text":"Muzyka i dźwięki odkrycia karty, pary, wygranej i końca gry.","status":"done","deps":["2"],"done":"2021-06-01"},{"id":"4","phase":"live","title":"Publikacja i opis","text":"Gra działa na GitHub Pages, README z linkiem do demo.","status":"done","milestone":true,"deps":["3"],"done":"2022-06-17"}],"backlog":[],"links":{"repo":"https://github.com/Horacy8/memory-card-game"},"ext":{}},"state":{"stage":"live","summary":"Projekt zakończony: gra gotowa i opublikowana, bez dalszych zmian.","next":"","status":"done","statusLabel":"Gotowy","statusReason":null,"updated":"2026-12-19T19:28:36+01:00","waiting":[]},"decisions":[{"id":"D-01","title":"Projekt zakończony","text":"Gra jest gotowa i zostaje bez dalszych zmian.","full":"Gra jest gotowa i zostaje bez dalszych zmian.","ceo":false,"date":"2026-12-19"}]};</script>
 <script>// Plan projektu: wspólna powłoka (nagłówek, etapy, „Czeka na Ciebie”, zakładki, motyw, Markdown).
 // Dane: window.PLAN = { plan, state, decisions } wstawione przez generator; typ dokłada widoki przez window.KIND.
 "use strict";
@@ -368,6 +369,7 @@ const I = {
   flag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 21V4M5.5 4.5h11l-2 4 2 4h-11"/></svg>',
   pause: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6.5v11M15 6.5v11"/></svg>',
   circle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="7"/></svg>',
+  archive: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v4H4zM5.5 9v10h13V9M10 13h4"/></svg>',
   dot: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="currentColor"/></svg>',
   alert: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.5v.01"/></svg>',
   sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>',
@@ -515,7 +517,10 @@ function shell(kind) {
   const worst = items.some((x) => x.status === "escalated") || waiting.some((w) => w.type === "escalation") ? "warn" : waiting.length ? "info" : "ok";
   document.body.dataset.glow = worst;
   if (EMBED) document.body.classList.add("embed");
-  const stateLabel = worst === "warn" ? [I.flag, "Czeka na decyzję", "warn"] : waiting.length ? [I.clock, `W toku · ${waiting.length} czeka na Ciebie`, "info"] : [I.clock, "W toku · nic nie czeka", "ok"];
+  // Stan projektu (flow-state.json: status) i to, co czeka; stary plik bez statusu pokazuje „W toku”.
+  const [lifeIcon, lifeTone] = { planned: [I.circle, ""], live: [I.check, "ok"], paused: [I.pause, ""], done: [I.check, "ok"], historical: [I.archive, ""] }[S.status] || [I.clock, "ok"];
+  const life = S.statusLabel || "W toku";
+  const stateLabel = worst === "warn" ? [I.flag, `${life} · czeka na decyzję`, "warn"] : waiting.length ? [lifeIcon, `${life} · ${waiting.length} czeka na Ciebie`, "info"] : [lifeIcon, `${life} · nic nie czeka`, lifeTone];
   const tabs = kind.tabs;
 
   document.body.insertAdjacentHTML("afterbegin", `
@@ -532,6 +537,7 @@ function shell(kind) {
         <span class="label ${stateLabel[2]}">${stateLabel[0]}${esc(stateLabel[1])}</span>
         <h1 class="display">${esc(P.title)}</h1>
         <p class="lead">${esc(P.goal)}</p>
+        ${S.statusReason ? `<p class="why">${esc(S.statusReason)}</p>` : ""}
       </div>
       <div class="progress-card">
         <div class="progress-top"><div class="big">${done}<small> / ${total}</small></div><div class="meta">${esc(kind.unit)} zrobione<br>${S.summary ? "" : ""}${phases[curPhase] ? `etap ${curPhase + 1} z ${phases.length}: <b style="color:var(--ink)">${esc(phases[curPhase].title)}</b>` : ""}</div></div>
@@ -551,7 +557,7 @@ function shell(kind) {
     </div>
     <div class="compact card" aria-label="Stan projektu">
       <span class="mark">${kind.icon}</span>
-      <div class="ct"><b>${esc(P.title)}</b><span>${done} z ${total} ${esc(kind.unitShort || kind.unit)} · ${phases[curPhase] ? esc(phases[curPhase].title) : ""}</span></div>
+      <div class="ct"><b>${esc(P.title)}</b><span>${S.statusLabel ? `${esc(S.statusLabel)} · ` : ""}${done} z ${total} ${esc(kind.unitShort || kind.unit)} · ${phases[curPhase] ? esc(phases[curPhase].title) : ""}</span></div>
       <div class="segbar" aria-hidden="true">${items.map((x) => `<i class="${x.status}"></i>`).join("")}</div>
       ${waiting.length ? `<button class="chip warnchip" data-go="overview">${I.flag}${waiting.length} czeka na Ciebie</button>` : `<span class="okline">${I.check}Nic nie czeka na Ciebie</span>`}
     </div>
