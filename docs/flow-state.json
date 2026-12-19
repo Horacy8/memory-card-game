@@ -3,9 +3,10 @@
   "kind": "dev",
   "project": "memory-card-game",
   "stage": "live",
+  "status": "done",
   "summary": "Projekt zakończony: gra gotowa i opublikowana, bez dalszych zmian.",
   "next": null,
-  "updated": "2026-12-19T18:58:54+01:00",
+  "updated": "2026-12-19T19:28:36+01:00",
   "waiting": [],
   "modules": [
     {
