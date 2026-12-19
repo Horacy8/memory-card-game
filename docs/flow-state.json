@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "kind": "dev",
+  "project": "memory-card-game",
+  "stage": "live",
+  "summary": "Projekt zakończony: gra gotowa i opublikowana, bez dalszych zmian.",
+  "next": null,
+  "updated": "2026-12-19T18:58:54+01:00",
+  "waiting": [],
+  "modules": [
+    {
+      "id": "1",
+      "title": "Plansza i karty",
+      "status": "done",
+      "pr": null
+    },
+    {
+      "id": "2",
+      "title": "Zasady gry",
+      "status": "done",
+      "pr": null
+    },
+    {
+      "id": "3",
+      "title": "Dźwięki",
+      "status": "done",
+      "pr": null
+    }
+  ]
+}
