@@ -1,6 +1,6 @@
 # Plan: Memory Card Game
 
-> Wygenerowane 19 gru 2026, 18:58 z `plan.json`, `flow-state.json` i `DECISIONS.md`. Nie edytuj ręcznie. Wersja graficzna: `plan.html`.
+> Wygenerowane 19 gru 2026, 19:28 z `plan.json`, `flow-state.json` i `DECISIONS.md`. Nie edytuj ręcznie. Wersja graficzna: `plan.html`.
 
 **Cel:** Gotowa gra pamięciowa w przeglądarce w klimacie Halloween: odnajdywanie par kart na czas. Projekt zakończony, bez dalszych zmian.
 
